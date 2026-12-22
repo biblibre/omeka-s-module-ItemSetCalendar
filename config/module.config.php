@@ -19,7 +19,7 @@ return [
         ],
     ],
     'listeners' => [
-        'ItemSetCalendar\Listener\MvcListeners'
+        'ItemSetCalendar\Listener\MvcListeners',
     ],
     'service_manager' => [
         'invokables' => [

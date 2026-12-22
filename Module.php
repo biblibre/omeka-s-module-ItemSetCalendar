@@ -6,7 +6,6 @@ use ItemSetCalendar\Form\ConfigForm;
 use Omeka\Module\AbstractModule;
 use Laminas\Mvc\Controller\AbstractController;
 use Laminas\Mvc\MvcEvent;
-use Laminas\View\Model\ViewModel;
 use Laminas\View\Renderer\PhpRenderer;
 
 class Module extends AbstractModule
